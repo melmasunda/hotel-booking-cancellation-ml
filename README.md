@@ -1,6 +1,18 @@
 # 🏨 Predicting Hotel Booking Cancellations Using Machine Learning
 ### A Comparative Analysis of Random Forest and Neural Networks
 
+[![Open In Colab](https://google.com)](https://colab.research.google.com/drive/10GUVVPvIbCaMLCbbgnalkErDGJdkjhV2?usp=sharing)
+
+### 📈 Key Model Results (Random Forest)
+
+| Metric | Score |
+| :--- | :--- |
+| **Accuracy** | 89% |
+| **ROC-AUC** | 0.958 |
+| **Recall** | 0.81 |
+
+---
+
 ## 📄 Project Overview
 This project analyzes hotel booking data to build predictive models that can forecast whether a reservation is likely to be canceled. Using machine learning techniques, I compare the performance of a Random Forest classifier and a Neural Network (MLPClassifier) based on accuracy, recall, AUC, and interpretability. The goal is to support better occupancy forecasting, reduce lost revenue, and identify actionable patterns in guest behavior.
 
@@ -19,9 +31,3 @@ This project analyzes hotel booking data to build predictive models that can for
 ## 📊 Dataset
 The dataset used is the Hotel Booking Demand dataset from Kaggle:  
 https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand
-
-## 🔗 Colab Notebook
-You can open and explore the full notebook here:  
-👉 **[Colab Notebook Link](https://colab.research.google.com/drive/10GUVVPvIbCaMLCbbgnalkErDGJdkjhV2?usp=sharing)**
-
-## 📂 Repository Structure
