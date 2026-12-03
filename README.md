@@ -1,8 +1,7 @@
 # 🏨 Predicting Hotel Booking Cancellations Using Machine Learning
 ### A Comparative Analysis of Random Forest and Neural Networks
 
-**[Open Interactive Notebook in Google Colab](https://google.com)**
-
+**[View Full Notebook & Charts (No Login Required)](https://nbviewer.org)** | **[Run in Google Colab](https://google.com)**
 
 ### 📈 Key Model Results (Random Forest)
 
